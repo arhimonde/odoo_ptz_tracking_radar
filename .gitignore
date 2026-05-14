@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.vscode/
+.idea/
+
+# YOLO & Models
+*.pt
+*.engine
+runs/
+
+# System files
+.DS_Store

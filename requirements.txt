@@ -1,0 +1,6 @@
+ultralytics
+deep-sort-realtime
+opencv-python
+numpy
+onvif-zeep
+simple-pid
